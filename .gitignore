@@ -1,0 +1,26 @@
+# Secrets — never commit real tokens or keys
+.env
+*.env
+credentials.json
+
+# Local n8n data / databases
+.n8n/
+*.db
+*.sqlite
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+
+
+
+
+
+
+
+
+
